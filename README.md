@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  The one song that matches your photo. The dinner bill split to the exact cent. The Instagram grid that finally looks right.<br>
-  I come up with the idea, design it, build it and put it online.
+  Right now that's 777 Radio, which picks songs for your photos, and Ahem Cat, which splits bills.<br>
+  I study CS and Business at Minerva, and most of my projects start as something I wanted for myself.
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 <a href="https://www.777radio.space"><img src="assets/777-radio.png" alt="777 Radio in light and dark mode: a vinyl record you drop a photo on" width="100%"></a>
 
-**Your photo already has a soundtrack. 777 Radio finds it.** Upload one picture or a whole carousel, and it reads the mood and energy, then picks three songs that fit. Under the hood is a library of **around 160 songs I chose and tagged by hand**, plus a mode that digs through all of Spotify.
+Upload a photo or a whole carousel and get three songs that fit the mood. I made it for Instagram posts. It searches **around 160 songs that I picked and tagged myself**, or all of Spotify if you want more surprises.
 
 `Next.js` `TypeScript` `OpenAI` `Spotify API` `Postgres` `Redis`
 
@@ -34,7 +34,7 @@
 
 <a href="https://ahemcat.click"><img src="assets/ahem-cat.png" alt="Ahem Cat: the home screen, and a friend's page showing what they owe" width="100%"></a>
 
-**A pixel cat that asks for your money back, so you don't have to.** Snap the receipt, say *"Mia had the sushi, we split the edamame"*, and send one link. Friends tap their name and pay, no account needed. It works in **13 languages**. Claude reads the receipt, but never touches the math: every cent is calculated in code, so the total always adds up.
+Take a photo of the receipt, say who had what, and send your friends one link. They tap their name, see what they owe and pay. Nobody needs an account, and it works in **13 languages**, including Kazakh. Claude reads the receipt, but the math is done in regular code so the totals are always right.
 
 `Next.js` `TypeScript` `Claude API` `Speech to text`
 
@@ -44,17 +44,17 @@
 
 <img src="assets/feed-planner.png" alt="Feed planner, in progress" width="100%">
 
-**For people who move one photo and ruin the whole grid.** Bring in your posts, sort ideas into piles, and see how the feed looks before anything goes live. Coming soon.
+A planner for my Instagram. You bring in your posts, sort new ideas into piles, and see how the feed will look before you post. Still working on it.
 
 <br>
 
 <h2><img src="assets/title-research.png" alt="Down the rabbit hole" height="37"></h2>
 
-**Can a machine learn my taste in music?** I spent a semester finding out, using my own 777 Radio library as the data.
+For my machine learning class (CS156) I tried to teach a model to tag songs the way I do, using my own 777 Radio library.
 
-- **Teaching it to hear mood.** Models trained on raw audio roughly **doubled the score of random guessing** at tagging songs the way I do.
-- **Finding what sound can't tell you.** *Energetic* and *romantic* are audible. *Pink* and *café* are not. Those only exist in my head.
-- **Composing a song for a photo.** In a blind test on 20 photos, the AI-composed track was my favorite **11 times**, and my least favorite 8 times.
+- Working only from the audio, the models scored about **twice as high as random guessing**.
+- Moods like *energetic* and *romantic* can be heard in a song. Tags like *pink* and *café* can't.
+- I also had AI compose songs for 20 of my photos and rated them blind. They were my favorite 11 times and my least favorite 8 times.
 
 `Python` `scikit-learn` `XGBoost` `CLAP` `CLIP` `MusicGen`
 
@@ -77,5 +77,5 @@
 </p>
 
 <p align="center">
-  Have a very specific use case? <a href="https://www.linkedin.com/in/kamilla-serikbay-92002524b/">Tell me about it ↗</a>
+  Have an idea or want to work together? <a href="https://www.linkedin.com/in/kamilla-serikbay-92002524b/">Message me ↗</a>
 </p>
