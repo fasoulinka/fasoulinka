@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="Kamilla Serikbay. San Francisco, Minerva '27. Computer Science and Business." width="100%">
+  <img src="assets/banner.png" alt="Kamilla Serikbay. San Francisco, Minerva '27. Computer Science and Business." width="100%">
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@ Take a photo of the receipt, say who had what, and send your friends one link. T
 
 <br>
 
-<img src="assets/feed-planner.png" alt="Feed planner, in progress" width="100%">
+<img src="assets/feed-planner-grid.png" alt="Feed planner, in progress: my Instagram grid inside the app" width="100%">
 
 A planner for my Instagram. You bring in your posts, sort new ideas into piles, and see how the feed will look before you post. Still working on it.
 
