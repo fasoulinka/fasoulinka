@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Kamilla Serikbay. San Francisco, Minerva '27. Computer Science and Business." width="100%">
-</p>
+
 
 <p align="center">
   <strong>I design and ship AI products for very specific use cases.</strong>
