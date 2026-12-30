@@ -63,6 +63,18 @@ For my machine learning class (CS156) I tried to teach a model to tag songs the 
 
 <br>
 
+<h2><img src="assets/title-work.png" alt="Where I've worked" height="37"></h2>
+
+| | | |
+|---|---|---|
+| **Toborlife AI** | Product Designer | Mountain View · 2024 to now |
+| **Attention** | Developer Team Lead | New York · 2025 |
+| **Seoul Nooks** | Web Designer | Seoul · 2025 |
+| **Minerva University** | Brand and Creative Intern | Taipei · 2024 to 2025 |
+| **Google** | Student project: prototyped new feature ideas for Google Photos in Figma | San Francisco · 2023 to 2024 |
+
+<br>
+
 <h2><img src="assets/title-tools.png" alt="What I build with" height="37"></h2>
 
 | | |
