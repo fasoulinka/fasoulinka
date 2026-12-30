@@ -41,6 +41,18 @@ Take a photo of the receipt, say who had what, and send your friends one link. T
 
 <br>
 
+<a href="https://github.com/fasoulinka/offline-checkin"><img src="assets/offline-checkin.png" alt="Offline check-in: a guest's ticket, and the phone at the door letting them in" width="100%"></a>
+
+Ticket scanning for events with several doors and no internet. Ordinary offline scanners can let the same screenshot in at two doors. Here every ticket has a home door that decides, and the phones talk to each other directly.
+
+I tested the rules against **every possible order of events** in small setups, about 96,000 situations, and nobody got in twice. That also turned up a bug that 800 random simulations had missed.
+
+`JavaScript` `WebRTC` `Distributed systems` `Model checking` `Cryptographic signatures`
+
+[**Code →**](https://github.com/fasoulinka/offline-checkin)
+
+<br>
+
 <img src="assets/feed-planner-grid.png" alt="Feed planner, in progress: my Instagram grid inside the app" width="100%">
 
 A planner for my Instagram. You bring in your posts, sort new ideas into piles, and see how the feed will look before you post. Still working on it.
@@ -79,6 +91,7 @@ For my machine learning class (CS156) I tried to teach a model to tag songs the 
 |---|---|
 | **Products** | TypeScript, React, Next.js, Tailwind CSS, Vercel |
 | **AI** | Claude, OpenAI, CLIP, CLAP, MusicGen |
+| **Systems** | JavaScript, WebRTC, offline-first web apps, model checking, GitHub Actions |
 | **Data & ML** | Python, scikit-learn, XGBoost, librosa, Postgres, Redis |
 
 <br>
