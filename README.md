@@ -26,6 +26,8 @@
 
 Upload a photo or a whole carousel and get three songs that fit the mood. I made it for Instagram posts. It searches **around 160 songs that I picked and tagged myself**, or all of Spotify if you want more surprises.
 
+**Over 1,000 photo matches** since I launched it in October 2025.
+
 `Next.js` `TypeScript` `OpenAI` `Spotify API` `Postgres` `Redis`
 
 [**Try it →**](https://www.777radio.space)
