@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <strong>I design and ship AI products for very specific use cases.</strong>
+  <strong>I design and ship products for very specific use cases.</strong>
 </p>
 
 <p align="center">
