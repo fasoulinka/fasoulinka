@@ -35,7 +35,7 @@ Upload a photo or a whole carousel and get three songs that fit the mood. I made
 
 <a href="https://ahemcat.click"><img src="assets/ahem-cat.png" alt="Ahem Cat: the home screen, and a friend's page showing what they owe" width="100%"></a>
 
-Take a photo of the receipt, say who had what, and send your friends one link. They tap their name, see what they owe and pay. Nobody needs an account, and it works in **13 languages**, including Kazakh. Claude reads the receipt, but the math is done in regular code so the totals are always right.
+Take a photo of the receipt, say who had what, and send your friends one link. They tap their name, see what they owe and pay. Nobody needs an account, and it works in **13 languages**. Claude reads the receipt, but the math is done in regular code so the totals are always right.
 
 `Next.js` `TypeScript` `Claude API` `Speech to text`
 
