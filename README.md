@@ -67,7 +67,7 @@ For my machine learning class (CS156) I tried to teach a model to tag songs the 
 
 | | | |
 |---|---|---|
-| **Toborlife AI** | Product Designer | Mountain View · 2024 to now |
+| **Toborlife AI** | Product Designer. Designed the logo and brand, the online robot store, and the rental and showroom pages | Mountain View · 2024 to now |
 | **Attention** | Developer Team Lead | New York · 2025 |
 | **Seoul Nooks** | Web Designer | Seoul · 2025 |
 | **Minerva University** | Brand and Creative Intern | Taipei · 2024 to 2025 |
@@ -86,7 +86,7 @@ For my machine learning class (CS156) I tried to teach a model to tag songs the 
 <br>
 
 <p align="center">
-  <img src="assets/footer.png" alt="" width="100%">
+  <img src="assets/water.png" alt="" width="100%">
 </p>
 
 <p align="center">
