@@ -67,7 +67,7 @@ For my machine learning class (CS156) I tried to teach a model to tag songs the 
 
 | | | |
 |---|---|---|
-| **Toborlife AI** | Product Designer. Designed the logo and brand, the online robot store, and the rental and showroom pages | Mountain View · 2024 to now |
+| **Toborlife AI** | Product Designer. Designed the first website, then the product pages for a store with 200+ products. Now updating the site with other designers | Mountain View · 2024 to now |
 | **Attention** | Developer Team Lead | New York · 2025 |
 | **Seoul Nooks** | Web Designer | Seoul · 2025 |
 | **Minerva University** | Brand and Creative Intern | Taipei · 2024 to 2025 |
