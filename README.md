@@ -14,7 +14,6 @@
 <p align="center">
   <a href="https://www.777radio.space">777 Radio ↗</a> &nbsp;·&nbsp;
   <a href="https://ahemcat.click">Ahem Cat ↗</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/kama777kama777/">Instagram ↗</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/kamilla-serikbay-92002524b/">LinkedIn ↗</a>
 </p>
 
