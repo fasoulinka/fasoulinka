@@ -49,7 +49,7 @@ I tested the rules against **every possible order of events** in small setups, a
 
 `JavaScript` `WebRTC` `Distributed systems` `Model checking` `Cryptographic signatures`
 
-[**Code →**](https://github.com/fasoulinka/offline-checkin)
+[**Try it →**](https://fasoulinka.github.io/offline-checkin/) &nbsp;·&nbsp; [Code →](https://github.com/fasoulinka/offline-checkin)
 
 <br>
 
