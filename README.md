@@ -37,7 +37,7 @@ Take a photo of the receipt, say who had what, and send your friends one link. T
 
 `Next.js` `TypeScript` `Claude API` `Speech to text`
 
-[**Try it →**](https://ahemcat.click) &nbsp;·&nbsp; [Code →](https://github.com/fasoulinka/ahem-cat)
+[**Try it →**](https://ahemcat.click) &nbsp;·&nbsp; [Code →](https://github.com/fasoulinka/ahem-cat-app)
 
 <br>
 
